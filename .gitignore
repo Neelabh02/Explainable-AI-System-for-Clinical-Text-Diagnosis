@@ -1,0 +1,7 @@
+patient_model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+__pycache__/
+venv/

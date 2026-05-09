@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clinical Diagnosis AI</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #bbdefb, #e3f2fd);
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 120px;
+            padding: 40px;
+            background: white;
+            width: 420px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1976d2;
+        }
+
+        input {
+            margin: 20px 0;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: #1976d2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0d47a1;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Clinical Diagnosis Prediction</h2>
+    <p>Upload your medical report for AI-based analysis</p>
+
+    <form action="/predict" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <br>
+        <button type="submit">Analyze Report</button>
+    </form>
+
+    {% if error %}
+        <p style="color:red">{{ error }}</p>
+    {% endif %}
+
+    <div class="footer">
+        Developed by Neelabh Tripathi | Sougata Mukharjee | Nitin Kumar
+    </div>
+
+</div>
+
+</body>
+</html>
